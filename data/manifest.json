@@ -1,0 +1,38 @@
+{
+  "version": "4.0-clean",
+  "scenario": "main",
+  "buffer": 100.0,
+  "k": 3,
+  "rf": "main",
+  "scope": "main_indices",
+  "metrics": [
+    "nrmse_sd",
+    "ubnrmse_sd",
+    "anomaly_r"
+  ],
+  "indices": [
+    "geographic",
+    "climate_combined",
+    "meteo_reduced",
+    "climate_log_precip",
+    "climate_log_aridity",
+    "soil_moisture"
+  ],
+  "candidate_n": 10,
+  "donor_training_days": 730,
+  "seed": 42,
+  "script_sha256": "b7ea986a24b5b6417ad9e9ecabb886570f61ec1714a204613cd9bb40291cb01d",
+  "data_manifest_sha256": "874bfd1ad45ea48ec701c8637e32b980271235c2f260ed0e64503880930d1edd",
+  "rf_parameters": {
+    "n_estimators": 60,
+    "max_depth": 15,
+    "min_samples_leaf": 18,
+    "max_features": 0.85,
+    "max_samples": 0.85,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "max_combinations": 100,
+  "random_fit_order": "sorted grid IDs"
+}
