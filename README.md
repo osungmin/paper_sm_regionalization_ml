@@ -82,3 +82,6 @@ The figures are saved in `modeling/results_final/figures/`.
 ## Citation
 
 Citation information will be updated upon publication of the manuscript.
+
+---
+*Note: This README file is drafted and formatted with the assistance of ChatGPT.*
