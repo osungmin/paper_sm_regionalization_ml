@@ -6,12 +6,7 @@ This repository contains the modeling and visualization codes for the manuscript
 
 ## Overview
 
-This study investigates the spatial transferability of random forest (RF) models for soil moisture estimation across 35 grid cells in Asia, focusing on:
-
-- The relationship between donor–target geographic distance and regionalization performance.
-- The effect of the number of donor sites.
-- The relationships between donor–target dissimilarities and regionalization performance.
-- The effectiveness of alternative donor selection strategies.
+This study investigates the spatial transferability of random forest (RF) models for soil moisture estimation across 35 grid cells in Asia.
 
 ## Repository Structure
 
@@ -67,7 +62,7 @@ Modeling results are saved in `modeling/results_final/`.
 
 ## Generating Figures
 
-After completing the modeling experiments, run the following scripts from the figure-script directory:
+After completing the modeling experiments, run the following scripts from the figures directory:
 
 ```bash
 python make_fig1_final.py
